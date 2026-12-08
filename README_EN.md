@@ -1,5 +1,9 @@
 # Chaoxing Work Export
 
+[![CI](https://github.com/liang2173/chaoxing-work-export/actions/workflows/ci.yml/badge.svg)](https://github.com/liang2173/chaoxing-work-export/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
+
 [中文](README.md) · English
 
 Turn a Chaoxing (学习通) assignment review page into a **print-ready booklet**: text in DOM order, images put back where they stood, answers and analyses preserved. No OCR, no re-flowing, no rewriting.

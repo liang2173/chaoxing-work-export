@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+*.docx binary
+*.pdf binary
+*.pptx binary
+*.png binary
+*.jpg binary
+*.zip binary
+
+references/*.md linguist-documentation

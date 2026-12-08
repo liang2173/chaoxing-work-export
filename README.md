@@ -1,5 +1,9 @@
 # 学习通作业题册导出 · Chaoxing Work Export
 
+[![CI](https://github.com/liang2173/chaoxing-work-export/actions/workflows/ci.yml/badge.svg)](https://github.com/liang2173/chaoxing-work-export/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
+
 中文 · [English](README_EN.md)
 
 把学习通（超星）的作业 / 回顾页整页导出成一份**能打印的题册**：文字按网页原顺序、图片原位插回、平台给的答案与解析一并保留。不做 OCR，不重排题干，不做二创。

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 先读「已知限制」
+    url: https://github.com/liang2173/chaoxing-work-export/blob/main/README.md
+    about: headless 浏览器拿不到登录态、work/task 入口会污染下载、下载目录不是 ~/Downloads，这三类问题 README 里已有结论。
+  - name: 先读「坑与死路」
+    url: https://github.com/liang2173/chaoxing-work-export/blob/main/references/pitfalls.md
+    about: 已验证走不通的做法都记在这里，提 issue 前先对一遍，能省一轮往返。
