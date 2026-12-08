@@ -1,0 +1,23 @@
+# === 抓取产物与个人数据：一律不入库 ===
+原始HTML/
+题目结构/
+图片/
+cookie.txt
+*.html
+*.json
+*.docx
+*.pdf
+*.png
+*.jpg
+
+# === 临时与本地环境 ===
+~$*
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
